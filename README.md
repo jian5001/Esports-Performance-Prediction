@@ -1,2 +1,9 @@
-# Esports-Performance-Prediction
-Predicting esports performance using psychological and physiological signals
+# Esports Performance Prediction
+
+## 심리 상태와 생체신호를 활용한 e스포츠 경기력 예측
+
+2026년 2학기 기계학습실습 기말 프로젝트
+
+### 프로젝트 목적
+이전 경기 성과와 심리 상태 및 생체신호를 활용하여
+e스포츠 플레이어의 경기력을 예측하는 머신러닝 프로젝트입니다.
